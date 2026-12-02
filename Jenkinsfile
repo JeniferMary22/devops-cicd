@@ -7,7 +7,7 @@ pipeline {
     }
 
     environment {
-        IMAGE_REPO = 'jenifermary/devops-cicd'
+        IMAGE_REPO = 'jenifermary/aws-devops'
         DOCKERHUB_CREDENTIALS = 'dockerhub-creds'
         K8S_NAMESPACE = 'devops-demo'
         K8S_DEPLOYMENT = 'webapp'
